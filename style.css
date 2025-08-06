@@ -1,0 +1,85 @@
+/* Importando uma fonte do Google Fonts para um visual mais moderno */
+@import url('https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap');
+
+/* Reset básico e configurações globais */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Roboto', sans-serif;
+    background-color: #f0f2f5; /* Um cinza bem claro para o fundo */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh; /* Faz com que o body ocupe a tela inteira */
+    color: #333;
+}
+
+/* O cartão principal que contém todo o perfil */
+.card {
+    background-color: #ffffff;
+    padding: 30px 40px;
+    border-radius: 15px; /* Bordas arredondadas */
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1); /* Sombra suave */
+    max-width: 400px;
+    width: 100%;
+    text-align: center;
+}
+
+/* Estilização da imagem de perfil */
+.perfil-img {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%; /* Deixa a imagem redonda */
+    border: 5px solid #ffffff; /* Borda branca para destacar */
+    box-shadow: 0 0 15px rgba(0, 0, 0, 0.2);
+    object-fit: cover; /* Garante que a imagem não fique distorcida */
+    margin-bottom: 20px;
+}
+
+/* Estilo para o nome */
+.nome {
+    font-size: 2em; /* 1em = tamanho da fonte do elemento pai */
+    font-weight: 700;
+    margin-bottom: 5px;
+}
+
+/* Estilo para o título/profissão */
+.titulo {
+    font-size: 1.1em;
+    font-weight: 400;
+    color: #666;
+    margin-bottom: 20px;
+}
+
+/* Estilo da biografia */
+.bio {
+    font-size: 1em;
+    line-height: 1.5; /* Espaçamento entre linhas */
+    margin-bottom: 25px;
+    color: #444;
+}
+
+/* Container dos ícones de redes sociais */
+.redes-sociais {
+    display: flex;
+    justify-content: center;
+    gap: 20px; /* Espaço entre os ícones */
+}
+
+/* Estilo dos links das redes sociais (ícones) */
+.redes-sociais a {
+    color: #333;
+    font-size: 1.8em;
+    text-decoration: none;
+    transition: transform 0.3s ease, color 0.3s ease; /* Animação suave */
+}
+
+/* Efeito ao passar o mouse sobre os ícones */
+.redes-sociais a:hover {
+    transform: scale(1.2); /* Aumenta o tamanho do ícone */
+    color: #0077b5; /* Cor do LinkedIn para o hover, pode ser qualquer outra */
+}
